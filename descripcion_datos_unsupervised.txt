@@ -1,0 +1,10 @@
+# DOCUMENTO DE DESCRIPCIÓN DEL DATASET (APRENDIZAJE NO SUPERVISADO)
+# PROYECTO: CLUSTERING DE ESTACIONES - SISTEMA DE TRANSPORTE
+
+1. ORIGEN DE LOS DATOS
+Dataset sintético diseñado para simular los registros de telemetría y molinetes en estaciones de transporte masivo. Al ser un modelo No Supervisado, no cuenta con una etiqueta previa (Target); el algoritmo debe descubrir los patrones por sí mismo.
+
+2. DICCIONARIO DE DATOS (VARIABLES DE ENTRADA)
+* pasajeros_hora: Cantidad promedio de usuarios que ingresan a la estación en una franja horaria.
+* tiempo_espera_min: Tiempo promedio en minutos que tarda un usuario en abordar un autobús.
+* rutas_disponibles: Cantidad de líneas o rutas de autobuses que realizan parada en dicha infraestructura.

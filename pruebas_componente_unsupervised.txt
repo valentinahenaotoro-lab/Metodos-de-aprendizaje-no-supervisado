@@ -1,0 +1,38 @@
+# REPORTE DE PRUEBAS - MODELO K-MEANS
+
+1. EVALUACIÓN DE GRUPOS ENCONTRADOS
+El algoritmo logró identificar dos perfiles de estaciones basándose exclusivamente en las distancias matemáticas (Similitud):
+- Grupo de Alta Demanda (Valores altos en pasajeros y tiempos de espera).
+- Grupo de Baja Demanda (Valores mínimos controlados).
+
+2. CASO DE PRUEBA INTERACTIVO REALIZADO
+Se ingresaron manualmente los datos de una estación colapsada:
+- Entradas: Pasajeros = 1500, Espera = 30, Rutas = 10
+- Resultado de la IA: "GRUPO A - Alta congestión vial. 🔴"
+- Estado de la prueba: EXITOSO. El algoritmo agrupa de forma correcta según el comportamiento aprendido.
+-------------------------------------------------------------
+Muestra de las estaciones registradas:
+   pasajeros_hora  tiempo_espera_min  rutas_disponibles
+0            1200                 25                  8
+1             200                  5                  2
+2            1100                 22                  7
+3             150                  4                  1
+4             950                 18                  6
+
+Entrenando modelo de aprendizaje no supervisado (K-Means)...
+
+Variables aprendidas por el algoritmo (Centros de cada grupo):
+[[ 200.     5.2    1.6]
+ [1080.    21.6    7. ]]
+
+=============================================
+  EVALUACIÓN DE NUEVA ESTACIÓN (NO SUPERVISADO) 
+=============================================
+
+Cantidad de pasajeros por hora: 2
+Tiempo de espera promedio (minutos): 12
+Número de rutas que pasan por la estación: 2
+
+---------------------------------------------
+ANÁLISIS IA: Pertenece al GRUPO B - Flujo de pasajeros bajo/estable. 🟢
+Acción recomendada: Operación bajo itinerario normal.
